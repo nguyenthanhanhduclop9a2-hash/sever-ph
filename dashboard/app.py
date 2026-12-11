@@ -79,7 +79,7 @@ def api_post(duong_dan, du_lieu):
 # ------------------------------------------
 with st.sidebar:
     st.header("Smart Soil Advisor")
-    server = st.text_input("Địa chỉ máy chủ", value="https://handy-traveller-brought-tiles.trycloudflare.com")
+    server = st.text_input("Địa chỉ máy chủ", value="https://asian-bring-comparing-kitchen.trycloudflare.com")
     st.session_state["server_url"] = server.strip() or "http://localhost:8000"
 
     try:
