@@ -1,0 +1,15 @@
+{
+  "type": "linear_2pt_from_buffers",
+  "slope_ph_per_v": -5.617767862698257,
+  "intercept_ph": 21.05485042539541,
+  "fit_points": [
+    {
+      "reference_ph": 4.01,
+      "raw_adc_voltage": 3.0334690476190476
+    },
+    {
+      "reference_ph": 6.86,
+      "raw_adc_voltage": 2.527405238095238
+    }
+  ]
+}

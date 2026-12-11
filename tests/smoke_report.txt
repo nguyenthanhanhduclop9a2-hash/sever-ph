@@ -1,0 +1,43 @@
+==================================================================
+SMOKE TEST SMART SOIL ADVISOR — 2026-12-08T10:56:28.657317+07:00
+Chế độ: TestClient
+==================================================================
+[PASS] GET /api/health trả 200
+[PASS] health có n_records/n_samples — {'status': 'ok', 'service': 'Smart Soil Advisor', 'n_records': 0, 'n_samples': 0, 'pending_commands': 0, 'llm_configured': False, 'time': '2026-12-08T10:56:28+07:00'}
+[PASS] POST /api/samples BUF401
+[PASS] POST /api/samples BUF686
+[PASS] POST /api/samples M901
+[PASS] POST /api/samples M902
+[PASS] POST /api/samples M903
+[PASS] Chặn reference_ph ngoài 0–14
+[PASS] POST /api/records (đệm 4.01) — record_id=1
+[PASS] POST /api/records (đệm 6.86)
+[PASS] POST /api/records M901 (pH≈5.2)
+[PASS] Chặn bản ghi thiếu sample_id
+[PASS] Chặn bản ghi thiếu raw_adc_voltage
+[PASS] GET /api/records/latest
+[PASS] Nhiệt độ & độ ẩm lưu đúng
+[PASS] GET /api/records lọc theo sample_id
+[PASS] reference_ph được join từ bảng mẫu
+[PASS] CSV records có cột reference_ph
+[PASS] CSV records có cột 8 đặc trưng
+[PASS] CSV samples có cột is_buffer
+[PASS] Chặn lệnh ngoài whitelist
+[PASS] POST lệnh START_MEASURE — {'ok': True, 'command_id': 1, 'pending': 1}
+[PASS] Chặn SET_LED_MODE sai mode
+[PASS] FIFO: lệnh 1 là START_MEASURE
+[PASS] FIFO: lệnh 2 là SET_LED_MODE rainbow
+[PASS] Hết hàng đợi trả null
+[PASS] Lệnh đã đánh dấu dispatched
+[PASS] GET /api/commands?pending=true
+[PASS] POST /api/explain trả 200
+[PASS] Lời giải thích không rỗng — provider=fallback_rules, 407 ký tự
+[PASS] Lời giải thích tiếng Việt có dấu
+[PASS] Cache lời giải thích (cached=true)
+--- Lời giải thích mẫu ---
+Kết quả đo cho thấy mẫu đất gần trung tính (pH 6.5–7.5): khoảng tối ưu cho đa số cây trồng. Một số cây tham khảo phù hợp: Lô hội (nha đam), Tỏi, Rau muống, Cải xanh / cải ngọt, Xoài. (Lưu ý: đây là lời giải thích dự phòng theo luật vì dịch vụ LLM chưa cấu hình hoặc không phản hồi — kiểm tra các biến LLM_* trong file server/.env. Kết quả chỉ mang tính tham khảo, không thay thế phân tích phòng thí nghiệm.)
+---------------------------
+==================================================================
+KẾT QUẢ: 32/32 kiểm tra PASS
+SMOKE TEST: TẤT CẢ ĐẠT ✅
+==================================================================

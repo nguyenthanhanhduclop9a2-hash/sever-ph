@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-12-08T03:55:07",
+  "warning": "KẾT QUẢ NÀY CHỈ CÓ GIÁ TRỊ KHI DÙNG DỮ LIỆU THẬT. Nếu chạy trên ml/data/simulated (bộ fixture kiểm thử) thì chỉ để xác minh code.",
+  "data_file": "ml/data/simulated/labeled.csv",
+  "n_records": 672,
+  "n_samples": 32,
+  "n_train_records": 504,
+  "n_test_records": 168,
+  "n_test_samples": 8,
+  "class_distribution_test": {
+    "gần trung tính": 63,
+    "kiềm": 63,
+    "axit": 42
+  },
+  "test_sample_ids": [
+    "M009",
+    "M010",
+    "M016",
+    "M018",
+    "M024",
+    "M025",
+    "M028",
+    "M029"
+  ],
+  "results": {
+    "baseline_2 điểm": {
+      "mae": 0.0526,
+      "rmse": 0.0649,
+      "group_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "stability_std_mean": 0.0593,
+      "stability_std_max": 0.0704,
+      "stability_target_le_0.2": true,
+      "type": "linear_2pt_from_buffers"
+    },
+    "decision_tree": {
+      "mae": 0.1397,
+      "rmse": 0.1794,
+      "group_accuracy": 0.994,
+      "macro_f1": 0.9947,
+      "stability_std_mean": 0.0438,
+      "stability_std_max": 0.1239,
+      "stability_target_le_0.2": true,
+      "type": "DecisionTreeRegressor(max_depth=4)"
+    },
+    "random_forest": {
+      "mae": 0.1108,
+      "rmse": 0.145,
+      "group_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "stability_std_mean": 0.0307,
+      "stability_std_max": 0.077,
+      "stability_target_le_0.2": true,
+      "type": "RandomForestRegressor(n_estimators=200)"
+    }
+  },
+  "cv_group_kfold": {
+    "baseline_2 điểm": {
+      "mae_mean": 0.0532,
+      "mae_std": 0.0033,
+      "folds": 5
+    },
+    "decision_tree": {
+      "mae_mean": 0.1541,
+      "mae_std": 0.0606,
+      "folds": 5
+    },
+    "random_forest": {
+      "mae_mean": 0.137,
+      "mae_std": 0.0611,
+      "folds": 5
+    }
+  },
+  "best_model": "random_forest",
+  "ml_beats_baseline": false,
+  "note_if_not_beats": "ML chưa thắng baseline — kiểm tra chất lượng nhãn, độ ổn định cảm biến, mất cân bằng lớp, rò rỉ dữ liệu và đặc trưng nhiệt độ (đề xuất F8). Báo cáo cả hai kết quả."
+}

@@ -1,0 +1,27 @@
+# ===== Thông tin nhạy cảm — KHÔNG commit (cam kết K trong đề xuất) =====
+server/.env
+server/soil.db*
+firmware/esp32s3_combo/wifi_config.py
+
+# ===== Dữ liệu đo thật & kết quả mô hình =====
+ml/data/*.csv
+ml/data/simulated/*.csv
+ml/models/*.joblib
+ml/results/test_sample_ids.json
+server/buffer_dump.txt
+firmware/**/buffer.txt
+firmware/**/cal.json
+
+# ===== Python =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ===== Hệ thống / IDE =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
