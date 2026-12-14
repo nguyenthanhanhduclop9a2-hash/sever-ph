@@ -1,0 +1,75 @@
+{
+  "data_file": "ml/data/measured/labeled.csv",
+  "warning": "",
+  "training_label_source": "reference_meter",
+  "n_measurements": 579,
+  "n_soil_measurements": 507,
+  "n_independent_soil_samples": 20,
+  "n_excluded_soil_samples": 0,
+  "n_train_samples": 15,
+  "n_test_samples": 5,
+  "n_test_records": 5,
+  "test_split_stratified_by_ph_group": true,
+  "test_split_warning": null,
+  "train_sample_ids": [
+    "D001",
+    "D002",
+    "D003",
+    "D005",
+    "D006",
+    "D007",
+    "D008",
+    "D010",
+    "D011",
+    "D012",
+    "D014",
+    "D016",
+    "D018",
+    "D019",
+    "D020"
+  ],
+  "test_sample_ids": [
+    "D004",
+    "D009",
+    "D013",
+    "D015",
+    "D017"
+  ],
+  "class_distribution_test": {
+    "axit": 4,
+    "gần trung tính": 1,
+    "kiềm": 0
+  },
+  "feature_columns": [
+    "baseline_ph",
+    "temperature_c",
+    "moisture_pct",
+    "stabilization_time_s"
+  ],
+  "results": {
+    "two_point_calibration": {
+      "mae": 0.4064,
+      "rmse": 0.4624,
+      "group_accuracy": 0.4,
+      "macro_f1": 0.1905,
+      "stability_std_mean": null
+    },
+    "decision_tree": {
+      "mae": 0.8857,
+      "rmse": 1.2579,
+      "group_accuracy": 0.8,
+      "macro_f1": 0.5079,
+      "stability_std_mean": null
+    },
+    "random_forest": {
+      "mae": 0.5066,
+      "rmse": 0.6834,
+      "group_accuracy": 0.8,
+      "macro_f1": 0.5079,
+      "stability_std_mean": null
+    }
+  },
+  "best_model": "random_forest",
+  "ml_beats_baseline": false,
+  "note_if_not_beats": "Kết quả được đánh giá trên pH tham chiếu độc lập; nếu ML chưa tốt hơn baseline hiệu chuẩn, cần thêm dữ liệu đo chuẩn và kiểm tra cảm biến."
+}

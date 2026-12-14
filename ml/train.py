@@ -177,6 +177,9 @@ def main():
     bo.add_argument("--no-cv", action="store_true", help="bỏ cross-validation GroupKFold")
     tuy = bo.parse_args()
 
+    if "simulated" in {part.lower() for part in Path(tuy.data).parts}:
+        raise SystemExit("Từ chối huấn luyện: dữ liệu trong thư mục simulated không được dùng.")
+
     rng = np.random.RandomState(tuy.seed)
     thu_muc_out = Path(tuy.out)
     thu_muc_out.mkdir(parents=True, exist_ok=True)
@@ -184,7 +187,14 @@ def main():
     thu_muc_model.mkdir(parents=True, exist_ok=True)
 
     # ---------- 1. Doc & lam sach ----------
-    df = xoa_thieu_dac_trung(nap_labeled(tuy.data))
+    df = nap_labeled(tuy.data)
+    if "is_simulated" in df.columns:
+        gia_lap = df["is_simulated"].astype(str).str.strip().str.lower().isin(
+            {"1", "1.0", "true", "yes"}
+        )
+        if gia_lap.any():
+            raise SystemExit("Từ chối huấn luyện: dữ liệu có bản ghi is_simulated=true.")
+    df = xoa_thieu_dac_trung(df)
     df["is_buffer"] = df["is_buffer"].astype(bool)
     print(f"Dữ liệu: {len(df)} bản ghi / {df['sample_id'].nunique()} mẫu độc lập")
 
@@ -277,8 +287,7 @@ def main():
 
     metrics = {
         "generated_at": pd.Timestamp.now().isoformat(timespec="seconds"),
-        "warning": "KẾT QUẢ NÀY CHỈ CÓ GIÁ TRỊ KHI DÙNG DỮ LIỆU THẬT. "
-                   "Nếu chạy trên ml/data/simulated (bộ fixture kiểm thử) thì chỉ để xác minh code.",
+        "warning": "Chỉ huấn luyện bằng dữ liệu đo thực tế; dữ liệu giả lập bị từ chối.",
         "data_file": str(tuy.data),
         "n_records": int(len(df)),
         "n_samples": int(df["sample_id"].nunique()),

@@ -38,7 +38,7 @@ và **giải thích kết quả bằng tiếng Việt qua LLM API** — theo đ�
 | Bo giao diện | ESP32-S3 Combo, MicroPython | Nhận UART, hiển thị, LED, buzzer, Wi-Fi POST/GET, đệm offline |
 | Truyền dữ liệu | UART (2 bo) + Wi-Fi/HTTP (đến server) | Đúng lựa chọn đề xuất (HTTP POST thay vì MQTT) |
 | Máy chủ | FastAPI + SQLite | Lưu bản ghi, bảng mẫu, hàng đợi lệnh, xuất CSV, gọi LLM |
-| ML | scikit-learn Decision Tree / Random Forest | Dự đoán pH từ 8 đặc trưng; so với baseline tuyến tính 2 điểm |
+| ML | scikit-learn Decision Tree / Random Forest | Train từ dữ liệu đo; pipeline workbook dùng các cột thực có |
 | Dashboard | Streamlit + Plotly | Thẻ pH, phân nhóm, lịch sử, đánh giá mô hình, gửi lệnh |
 
 ---
@@ -65,13 +65,15 @@ SmartSoilAdvisor/
 ├── ml/
 │   ├── common.py              # 8 đặc trưng + ngưỡng nhóm pH
 │   ├── label_data.py          # B1: gán reference_ph theo sample_id (F2)
-│   ├── train.py               # B2: baseline 2 điểm vs DT/RF, split theo mẫu (F4–F7)
+│   ├── train.py               # Pipeline schema đầy đủ; từ chối dữ liệu giả lập
+│   ├── import_measurements.py # Chuẩn hóa workbook đo và metadata mẫu đã đăng ký
+│   ├── train_measured.py      # Train bằng dữ liệu đo mới trong workbook
 │   ├── export_from_db.py      # Xuất CSV từ server/soil.db
-│   ├── data/                  # CSV thật + README định dạng
+│   ├── data/measured/         # CSV đo thật, metrics và cấu hình hiệu chuẩn
 │   ├── models/                # Mô hình đã lưu
-│   └── results/               # metrics.json + biểu đồ PNG
+│   └── data/README.md         # Hướng dẫn schema và huấn luyện
 ├── dashboard/app.py           # Streamlit + Plotly
-├── tools/simulate_data.py     # Fixture kiểm thử pipeline (KHÔNG dùng báo cáo)
+├── tools/simulate_data.py     # Chỉ sinh dữ liệu kiểm thử; train từ chối dữ liệu giả lập
 └── tests/smoke_test_api.py    # Kiểm thử API đầu-cuối (không cần phần cứng)
 ```
 
@@ -194,46 +196,31 @@ LLM_FALLBACK_RULES=true                        # true = LLM lỗi thì trả lu�
 
 ---
 
-## 7. Thu dữ liệu thật (≥ 500 bản ghi) và huấn luyện
+## 7. Dữ liệu đo mới và huấn luyện
 
-Thứ tự một phiên thu (đúng kịch bản đề xuất F2):
+Mô hình hiện được huấn luyện từ workbook đo thực tế `maudo.xlsx` và danh sách mẫu đã
+đăng ký `dangkymau.csv`. Dữ liệu giả lập cũ trong `ml/data/simulated/`, các model và
+báo cáo train từ bộ đó đã được xóa. Hai script huấn luyện từ chối dữ liệu có đường dẫn
+`simulated` hoặc cột `is_simulated=true`.
 
-1. **Đăng ký bảng mẫu**: dashboard → tab *Đăng ký mẫu* (hoặc `POST /api/samples`).
-   Mỗi mẫu đất nhập `reference_ph` theo máy đo tham chiếu; 2 mẫu đệm thì
-   `ph_source=buffer`, mã gợi ý `BUF401`, `BUF686`.
-2. **Đo lặp ≥ 20 lần/mẫu**: chọn mã mẫu + người đo ở sidebar → **▶ Bắt đầu đo**
-   (hoặc nút BOOT trên bo đo). `SET_SAMPLE_ID` để thiết bị nhớ mã mẫu cho đo tự động.
-3. Ít nhất **25 mẫu đất × 20 lần** (mục tiêu mỗi nhóm pH ≥ 5 mẫu độc lập; nhóm nào thiếu
-   ghi rõ trong báo cáo — F2). Thành viên luân phiên đo (`OP1…OP5`).
-4. **Xuất dữ liệu**:
-   ```bash
-   python ml/export_from_db.py --db server/soil.db --out ml/data
-   # hoặc: curl http://localhost:8000/api/export/records.csv -o ml/data/records.csv
-   ```
-5. **Gán nhãn** (script tự động theo sample_id — F2, không gán tay):
-   ```bash
-   python ml/label_data.py --records ml/data/records.csv \
-                           --samples ml/data/samples.csv \
-                           --out ml/data/labeled.csv
-   ```
-6. **Huấn luyện & đánh giá**:
-   ```bash
-   python ml/train.py --data ml/data/labeled.csv --out ml/results --models-out ml/models
-   ```
+Chạy từ thư mục gốc:
 
-Kết quả ở `ml/results/`: `metrics.json`, `test_sample_ids.json` (**danh sách mẫu kiểm thử
-đã khóa** — F6), 4 biểu đồ PNG (MAE/RMSE, confusion matrix, dự đoán vs tham chiếu, mức độ
-quan trọng đặc trưng), `classification_report.txt`; mô hình ở `ml/models/`.
+```powershell
+python ml/import_measurements.py --input C:\Users\admin\Desktop\maudo.xlsx --registered-samples C:\Users\admin\Desktop\dangkymau.csv --out ml/data/measured
+python ml/train_measured.py --data ml/data/measured/labeled.csv --out ml/data/measured --models-out ml/models
+```
 
-**Điều lệ đánh giá (F7):** tách 20–25% **theo sample_id**, mẫu đệm không nằm trong tập
-kiểm thử; MAE của ML phải thấp hơn baseline; Accuracy ≥ 0.80; Macro-F1 ≥ 0.75; std dự
-báo giữa các lần đo cùng mẫu ≤ 0.2. Nếu ML không thắng baseline, giữ nguyên kết quả và
-làm theo F8 (kiểm tra nhãn, độ ổn định, mất cân bằng lớp, rò rỉ dữ liệu, đặc trưng nhiệt
-độ) — `train.py` đã ghi chú điều này trong `metrics.json`.
+`samples.csv` giữ nguyên `reference_ph` đã hiệu chuẩn từ bộ dữ liệu đo; các cột đăng ký
+còn lại được lấy từ `dangkymau.csv`. `train_measured.py` dùng bốn cột có trong workbook
+(`baseline_ph`, nhiệt độ, độ ẩm, thời gian ổn định), gộp lượt đo theo `sample_id`, rồi
+tách mẫu train/test. Kết quả ở `ml/data/measured/metrics.json`; model ở
+`ml/models/measured_*.joblib`. Dashboard mặc định đọc metrics từ bộ đo này.
 
-> ⚠️ `ml/data/simulated/` là **bộ fixture GIẢ LẬP** để kiểm tra code (đã chạy chứng minh
-> end-to-end trong repo). Số liệu trong `ml/results/` hiện tại tính trên fixture —
-> **không dùng cho báo cáo/bảo vệ**; hãy huấn luyện lại sau khi thu đủ dữ liệu thật.
+**Giới hạn nhãn hiện tại:** F004/F007 được dùng để hiệu chuẩn hai điểm; pH đất được
+suy ra từ `baseline_ph` sau hiệu chuẩn chứ chưa phải phép đo tham chiếu độc lập. Hiện
+có 20 mẫu đất độc lập, nên metrics chỉ xác minh pipeline trên số đo mới, không chứng
+minh độ chính xác pH thực tế. Cần đo thêm mẫu và nhập pH từ máy tham chiếu để đánh giá
+khách quan. Không dùng các chỉ số này để khẳng định mô hình đã đạt chuẩn thực địa.
 
 ---
 
@@ -276,7 +263,7 @@ buzzer: chóc lên = có kết quả mới, thấp 2 tiếng = lỗi/mất kết
 | pH nhảy liên tục | Chưa ổn định nhiệt; rửa điện cực; tăng `STABLE_STD_V` nếu mẫu quá động |
 | Hiệu chuẩn slope vô lý (ví dụ −337 pH/V) | Hai điểm đệm cho điện áp quá gần nhau — làm lại `CAL_POINT` 2 đệm |
 | `train.py` báo thiếu mẫu đệm | Đăng ký & đo 2 mẫu `is_buffer` trước (baseline 2 điểm cần 2 mốc pH) |
-| Kết quả `metrics.json` không đổi | Đang đọc `ml/data/simulated` — huấn luyện lại trên CSV dữ liệu thật |
+| Dashboard không có metrics mới | Chạy `ml/import_measurements.py` rồi `ml/train_measured.py` trên dữ liệu đo thật |
 
 ## 11. Bảo mật & phân công (cam kết K)
 
@@ -289,9 +276,9 @@ buzzer: chóc lên = có kết quả mới, thấp 2 tiếng = lỗi/mất kết
 ## 12. Bằng chứng kiểm thử đã chạy trong repo
 
 - `python tests/smoke_test_api.py` → **32/32 PASS** (log: `tests/smoke_report.txt`).
-- Pipeline trên fixture: 672 bản ghi/32 mẫu → gán nhãn → split theo mẫu (8 test/22 train,
-  2 mẫu đệm chỉ train) → baseline MAE 0.053; Decision Tree 0.140; Random Forest 0.111
-  → `ml_beats_baseline: false` (trung thực theo F8 — baseline tuyến tính mạnh khi cảm
-  biến gần tuyến tính; với dữ liệu thật có trôi/nhiễu, hãy đánh giá lại và báo cáo cả hai).
+- Bộ CSV và model train từ dữ liệu giả lập trước đây đã bị xóa; script train chặn dữ liệu
+  giả lập. `tools/simulate_data.py` chỉ còn là công cụ tạo dữ liệu tạm phục vụ kiểm thử.
+- Model hiện tại dùng dữ liệu đo thật D001–D020 và hai dung dịch đệm F004/F007; xem cảnh
+  báo về nhãn suy ra từ cảm biến trong `ml/data/measured/metrics.json`.
 - Chạy thật `uvicorn + streamlit`: nạp 150 bản ghi qua HTTP, dashboard hiển thị đủ 4
   widget, AI giải thích hoạt động, xuất CSV có cột `reference_ph`, log sạch.

@@ -1,0 +1,580 @@
+﻿sample_id,operator_id,measured_at,baseline_ph,temperature_c,moisture_pct,stabilization_time_s,is_buffer,source_record_id,sensor_ph_group,reference_ph,ph_source,ph_group
+F007,OP1,2026-12-12T15:30:32+07:00,7.28,28.78,100.0,0.9,1,74,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:30:38+07:00,7.3,28.78,100.0,0.9,1,75,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:30:45+07:00,7.33,28.81,100.0,0.9,1,76,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:30:52+07:00,7.32,28.81,100.0,0.9,1,77,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:31:43+07:00,7.31,28.78,100.0,0.9,1,78,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:31:50+07:00,7.29,28.78,100.0,0.9,1,79,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:31:56+07:00,7.32,28.81,100.0,0.9,1,80,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:32:03+07:00,7.29,28.75,100.0,0.9,1,81,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:32:09+07:00,7.31,28.78,100.0,0.9,1,82,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:32:15+07:00,7.23,28.81,100.0,0.9,1,83,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:32:23+07:00,7.3,28.78,100.0,0.9,1,84,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:32:28+07:00,7.32,28.78,100.0,0.9,1,85,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:32:35+07:00,7.32,28.78,100.0,0.9,1,86,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:34:34+07:00,7.25,28.81,100.0,0.9,1,87,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:34:50+07:00,7.28,28.84,100.0,0.9,1,88,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:35:15+07:00,7.25,28.81,100.0,0.9,1,89,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:35:21+07:00,7.28,28.81,100.0,0.9,1,90,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:35:35+07:00,7.33,28.81,100.0,0.9,1,91,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:35:51+07:00,7.32,28.88,100.0,0.9,1,92,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:36:26+07:00,7.29,28.88,100.0,0.9,1,93,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:36:46+07:00,7.31,28.88,100.0,0.9,1,94,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:37:11+07:00,7.31,28.88,100.0,0.9,1,95,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:37:30+07:00,7.3,28.88,100.0,0.9,1,96,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:37:51+07:00,7.33,28.84,100.0,0.9,1,97,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:38:21+07:00,7.3,28.88,100.0,0.9,1,98,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:39:01+07:00,7.29,28.84,100.0,0.9,1,99,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:39:21+07:00,7.26,28.81,100.0,0.9,1,100,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:39:42+07:00,7.26,28.81,100.0,1.4,1,101,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:40:01+07:00,7.29,28.81,100.0,0.9,1,102,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:40:21+07:00,7.27,28.72,100.0,0.9,1,103,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:40:42+07:00,7.33,28.38,100.0,0.9,1,104,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:41:07+07:00,7.25,28.25,100.0,0.9,1,105,gần trung tính,7.0,buffer,gần trung tính
+F007,OP1,2026-12-12T15:41:42+07:00,7.28,28.25,100.0,0.9,1,106,gần trung tính,7.0,buffer,gần trung tính
+F004,OP1,2026-12-13T10:32:27+07:00,3.9,27.56,100.0,0.9,1,107,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:32:43+07:00,3.9,27.56,100.0,0.9,1,108,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:32:55+07:00,3.8,27.56,100.0,0.9,1,109,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:33:08+07:00,3.8,27.56,100.0,0.9,1,110,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:33:29+07:00,3.9,27.56,100.0,0.9,1,111,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:33:41+07:00,3.9,27.56,100.0,0.9,1,112,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:33:58+07:00,3.9,27.56,100.0,0.9,1,113,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:34:07+07:00,3.9,27.56,100.0,0.9,1,114,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:34:26+07:00,3.87,27.56,100.0,0.9,1,115,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:34:39+07:00,3.92,27.56,100.0,0.9,1,116,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:34:54+07:00,3.9,27.56,100.0,0.9,1,117,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:35:25+07:00,3.91,27.56,100.0,0.9,1,118,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:35:33+07:00,3.89,27.56,100.0,0.9,1,119,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:35:43+07:00,3.89,27.56,100.0,0.9,1,120,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:35:51+07:00,3.89,27.56,100.0,0.9,1,121,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:36:09+07:00,3.89,27.56,100.0,0.9,1,122,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:36:27+07:00,3.89,27.56,100.0,0.9,1,123,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:36:39+07:00,3.88,27.56,100.0,0.9,1,124,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:36:46+07:00,3.88,27.56,100.0,0.9,1,125,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:37:14+07:00,3.88,27.56,100.0,0.9,1,126,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:37:29+07:00,3.88,27.56,100.0,0.9,1,127,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:37:36+07:00,3.88,27.56,100.0,0.9,1,128,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:37:43+07:00,3.87,27.56,100.0,0.9,1,129,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:38:11+07:00,3.87,27.56,100.0,0.9,1,130,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:38:27+07:00,3.88,27.56,100.0,0.9,1,131,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:38:33+07:00,3.87,27.56,100.0,0.9,1,132,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:38:46+07:00,3.87,27.56,100.0,0.9,1,133,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:39:17+07:00,3.86,27.56,100.0,0.9,1,134,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:39:25+07:00,3.86,27.56,100.0,0.9,1,135,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:39:35+07:00,3.86,27.56,100.0,0.9,1,136,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:39:46+07:00,3.86,27.56,100.0,0.9,1,137,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:40:19+07:00,3.87,27.56,100.0,0.9,1,138,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:40:22+07:00,3.89,27.56,100.0,0.9,1,139,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:40:37+07:00,3.85,27.56,100.0,0.9,1,140,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:40:49+07:00,3.85,27.56,100.0,0.9,1,141,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:41:18+07:00,3.86,27.56,100.0,0.9,1,142,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:41:24+07:00,3.84,27.56,100.0,0.9,1,143,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:41:31+07:00,3.85,27.56,100.0,0.9,1,144,axit,4.0,buffer,axit
+F004,OP1,2026-12-13T10:41:37+07:00,3.85,27.56,100.0,0.9,1,145,axit,4.0,buffer,axit
+D001,OP1,2026-12-13T10:50:40+07:00,4.3,28.12,27.7,0.9,0,146,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:51:05+07:00,4.32,28.12,27.5,0.9,0,147,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:51:30+07:00,4.34,28.16,27.2,0.9,0,148,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:51:50+07:00,4.37,28.19,27.3,0.9,0,149,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:52:18+07:00,4.43,28.19,27.3,0.9,0,150,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:52:51+07:00,4.43,28.25,27.7,0.9,0,151,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:52:57+07:00,4.43,28.19,27.7,0.9,0,152,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:53:03+07:00,4.42,28.19,27.5,0.9,0,153,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:53:47+07:00,4.35,28.25,27.8,0.9,0,154,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:54:46+07:00,4.42,28.25,27.5,0.9,0,155,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:54:53+07:00,4.42,28.25,27.7,0.9,0,156,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:55:00+07:00,4.39,28.25,27.3,0.9,0,157,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:55:48+07:00,4.46,28.25,27.7,0.9,0,158,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:55:53+07:00,4.48,28.25,27.2,0.9,0,159,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:56:00+07:00,4.45,28.25,27.5,0.9,0,160,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:56:43+07:00,4.43,28.25,27.3,0.9,0,161,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:56:49+07:00,4.43,28.28,27.5,0.9,0,162,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:56:56+07:00,4.44,28.28,27.3,0.9,0,163,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:57:02+07:00,4.43,28.28,27.5,0.9,0,164,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:57:09+07:00,4.46,28.31,27.5,0.9,0,165,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:57:54+07:00,4.4,28.28,27.0,0.9,0,166,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:58:00+07:00,4.39,28.31,27.2,0.9,0,167,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:58:07+07:00,4.41,28.31,27.2,0.9,0,168,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:58:13+07:00,4.37,28.31,27.2,0.9,0,169,axit,5.0,reference_meter,axit
+D001,OP1,2026-12-13T10:58:20+07:00,4.38,28.31,27.2,0.9,0,170,axit,5.0,reference_meter,axit
+D002,OP1,2026-12-13T11:13:34+07:00,3.64,28.38,100.0,0.9,0,171,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:13:41+07:00,3.65,28.34,100.0,0.9,0,172,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:13:47+07:00,3.64,28.38,100.0,0.9,0,173,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:13:54+07:00,3.64,28.34,100.0,0.9,0,174,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:14:00+07:00,3.66,28.38,100.0,0.9,0,175,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:14:44+07:00,3.63,28.41,100.0,0.9,0,176,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:14:51+07:00,3.61,28.41,100.0,0.9,0,177,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:14:57+07:00,3.59,28.41,100.0,0.9,0,178,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:15:05+07:00,3.61,28.38,100.0,0.9,0,179,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:15:12+07:00,3.61,28.41,100.0,0.9,0,180,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:16:26+07:00,3.58,28.44,100.0,0.9,0,181,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:16:32+07:00,3.56,28.44,100.0,0.9,0,182,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:16:38+07:00,3.6,28.44,100.0,0.9,0,183,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:16:45+07:00,3.58,28.44,100.0,0.9,0,184,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:16:51+07:00,3.59,28.44,100.0,0.9,0,185,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:17:36+07:00,3.53,28.44,100.0,0.9,0,186,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:17:42+07:00,3.52,28.44,100.0,0.9,0,187,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:17:50+07:00,3.54,28.44,100.0,0.9,0,188,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:17:56+07:00,3.53,28.44,100.0,0.9,0,189,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:18:02+07:00,3.59,28.44,100.0,0.9,0,190,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:18:08+07:00,3.52,28.44,100.0,0.9,0,191,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:19:42+07:00,3.51,28.44,100.0,0.9,0,192,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:19:48+07:00,3.51,28.44,100.0,0.9,0,193,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:19:55+07:00,3.51,28.44,100.0,0.9,0,194,axit,4.3,reference_meter,axit
+D002,OP1,2026-12-13T11:20:01+07:00,3.5,28.47,100.0,0.9,0,195,axit,4.3,reference_meter,axit
+D003,OP1,2026-12-13T11:33:52+07:00,2.98,28.75,42.7,0.9,0,196,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:36:58+07:00,3.06,28.81,43.1,0.9,0,197,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:37:04+07:00,3.03,28.81,42.8,0.9,0,198,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:37:10+07:00,3.07,28.81,43.1,0.9,0,199,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:37:17+07:00,3.07,28.81,43.0,0.9,0,200,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:38:18+07:00,3.04,28.84,43.1,0.9,0,201,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:38:25+07:00,3.08,28.81,42.8,0.9,0,202,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:38:31+07:00,3.06,28.84,43.1,0.9,0,203,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:38:38+07:00,3.06,28.84,43.0,0.9,0,204,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:38:44+07:00,3.04,28.84,43.1,0.9,0,205,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:40:09+07:00,3.05,28.88,42.8,0.9,0,206,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:40:16+07:00,3.05,28.88,43.0,0.9,0,207,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:40:22+07:00,3.06,28.88,43.1,0.9,0,208,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:40:28+07:00,3.05,28.88,42.8,0.9,0,209,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:40:35+07:00,3.05,28.88,42.8,0.9,0,210,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:41:40+07:00,3.06,28.88,43.1,0.9,0,211,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:41:46+07:00,3.07,28.88,43.0,0.9,0,212,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:41:53+07:00,3.07,28.88,42.8,0.9,0,213,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:41:59+07:00,3.05,28.88,43.0,0.9,0,214,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:42:06+07:00,3.06,28.88,43.1,0.9,0,215,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:42:45+07:00,3.06,28.88,43.0,0.9,0,216,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:42:52+07:00,3.06,28.88,43.0,0.9,0,217,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:42:58+07:00,3.07,28.88,43.0,0.9,0,218,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:43:05+07:00,3.1,28.88,43.0,0.9,0,219,axit,4.5,reference_meter,axit
+D003,OP1,2026-12-13T11:43:11+07:00,3.09,28.88,43.0,0.9,0,220,axit,4.5,reference_meter,axit
+D004,OP1,2026-12-13T11:50:18+07:00,5.69,28.22,21.2,7.0,0,221,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:50:59+07:00,5.23,28.19,20.5,2.3,0,222,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:51:05+07:00,5.06,28.19,20.6,7.0,0,223,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:51:12+07:00,5.39,28.22,20.5,2.7,0,224,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:51:18+07:00,5.17,28.19,20.3,0.9,0,225,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:51:24+07:00,5.47,28.19,20.3,0.9,0,226,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:52:13+07:00,5.27,28.16,21.7,4.8,0,227,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:52:20+07:00,4.91,28.19,21.7,7.0,0,228,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:52:28+07:00,5.94,28.19,21.9,7.0,0,229,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:52:33+07:00,4.84,28.16,22.0,0.9,0,230,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:53:24+07:00,4.86,28.16,23.3,0.9,0,231,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:53:30+07:00,4.87,28.16,23.6,0.9,0,232,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:53:37+07:00,4.75,28.19,23.3,0.9,0,233,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:53:44+07:00,5.2,28.16,23.3,0.9,0,234,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:53:50+07:00,5.37,28.19,23.3,2.3,0,235,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:54:39+07:00,4.61,28.19,22.7,1.1,0,236,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:54:46+07:00,4.63,28.19,22.5,0.9,0,237,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:54:52+07:00,4.58,28.16,22.3,0.9,0,238,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:54:59+07:00,4.63,28.19,22.5,0.9,0,239,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:55:05+07:00,4.6,28.19,22.2,0.9,0,240,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:57:46+07:00,4.61,28.22,25.5,0.9,0,241,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:57:52+07:00,4.58,28.22,25.2,0.9,0,242,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:57:59+07:00,4.58,28.25,25.0,0.9,0,243,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:58:05+07:00,4.64,28.25,25.2,0.9,0,244,axit,5.7,reference_meter,axit
+D004,OP1,2026-12-13T11:58:12+07:00,4.62,28.25,26.9,0.9,0,245,axit,5.7,reference_meter,axit
+D005,OP1,2026-12-13T12:06:15+07:00,2.79,27.62,38.6,0.9,0,246,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:06:49+07:00,2.78,27.62,30.5,0.9,0,247,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:06:56+07:00,2.72,27.62,29.8,0.9,0,248,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:07:02+07:00,2.71,27.62,28.8,0.9,0,249,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:07:09+07:00,2.75,27.62,28.9,0.9,0,250,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:07:55+07:00,2.74,27.62,31.1,0.9,0,251,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:08:02+07:00,2.72,27.62,31.4,0.9,0,252,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:08:08+07:00,2.72,27.62,31.2,0.9,0,253,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:08:15+07:00,2.74,27.62,31.2,0.9,0,254,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:08:21+07:00,2.72,27.62,31.2,0.9,0,255,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:09:41+07:00,2.72,27.62,28.6,0.9,0,256,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:09:47+07:00,2.71,27.62,28.4,0.9,0,257,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:09:54+07:00,2.73,27.62,28.6,0.9,0,258,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:10:00+07:00,2.73,27.66,28.6,0.9,0,259,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:10:07+07:00,2.72,27.66,28.4,0.9,0,260,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:12:42+07:00,2.72,27.69,14.4,0.9,0,261,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:12:49+07:00,2.73,27.69,14.7,0.9,0,262,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:12:55+07:00,2.71,27.69,14.7,0.9,0,263,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:13:02+07:00,2.74,27.69,14.5,0.9,0,264,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:13:08+07:00,2.72,27.69,14.5,0.9,0,265,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:14:03+07:00,2.72,27.69,20.8,0.9,0,266,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:14:09+07:00,2.72,27.69,18.0,0.9,0,267,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:14:16+07:00,2.74,27.69,17.8,0.9,0,268,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:14:22+07:00,2.74,27.69,18.0,0.9,0,269,axit,3.45,reference_meter,axit
+D005,OP1,2026-12-13T12:14:29+07:00,2.73,27.69,17.8,0.9,0,270,axit,3.45,reference_meter,axit
+D006,OP1,2026-12-13T12:18:09+07:00,4.42,28.03,44.1,0.9,0,271,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:18:16+07:00,4.4,28.06,44.1,0.9,0,272,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:18:22+07:00,4.41,28.06,44.1,0.9,0,273,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:18:29+07:00,4.47,28.03,44.1,0.9,0,274,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:18:35+07:00,4.45,28.06,43.9,0.9,0,275,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:18:42+07:00,4.42,28.06,44.1,0.9,0,276,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:19:50+07:00,4.46,28.06,48.1,0.9,0,277,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:19:56+07:00,4.48,28.06,48.4,0.9,0,278,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:20:03+07:00,4.51,28.06,48.3,0.9,0,279,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:20:09+07:00,4.47,28.06,48.4,0.9,0,280,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:20:16+07:00,4.49,28.06,48.4,0.9,0,281,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:21:01+07:00,4.5,28.06,49.2,0.9,0,282,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:21:07+07:00,4.5,28.09,48.9,0.9,0,283,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:21:14+07:00,4.52,28.06,49.2,0.9,0,284,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:21:20+07:00,4.5,28.06,49.1,0.9,0,285,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:21:27+07:00,4.53,28.06,48.8,0.9,0,286,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:22:46+07:00,4.49,28.06,51.7,0.9,0,287,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:22:53+07:00,4.51,28.06,53.8,0.9,0,288,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:22:59+07:00,4.5,28.06,53.1,0.9,0,289,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:23:06+07:00,4.49,28.06,53.8,0.9,0,290,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:23:12+07:00,4.49,28.06,53.3,0.9,0,291,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:28:29+07:00,4.64,28.06,57.7,0.9,0,292,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:28:35+07:00,4.64,28.06,57.7,0.9,0,293,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:28:42+07:00,4.64,28.06,57.7,0.9,0,294,axit,4.55,reference_meter,axit
+D006,OP1,2026-12-13T12:28:49+07:00,4.64,28.06,57.7,0.9,0,295,axit,4.55,reference_meter,axit
+D007,OP1,2026-12-13T12:40:03+07:00,3.89,29.91,69.5,0.9,0,296,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:40:14+07:00,3.96,29.91,69.7,0.9,0,297,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:40:26+07:00,3.96,29.91,69.5,0.9,0,298,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:40:39+07:00,3.96,29.91,69.5,0.9,0,299,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:40:48+07:00,3.94,29.91,69.5,0.9,0,300,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:41:11+07:00,3.85,30.03,69.4,0.9,0,301,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:41:25+07:00,3.81,30.03,69.4,0.9,0,302,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:41:39+07:00,3.83,30.03,69.2,0.9,0,303,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:41:45+07:00,3.8,30.06,69.4,0.9,0,304,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:41:57+07:00,3.79,30.03,69.1,1.6,0,305,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:42:05+07:00,3.83,30.12,68.9,0.9,0,306,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:42:17+07:00,3.77,30.12,69.1,0.9,0,307,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:42:24+07:00,3.78,30.09,68.9,0.9,0,308,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:42:36+07:00,3.67,30.12,68.9,0.9,0,309,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:42:48+07:00,3.71,30.09,68.9,0.9,0,310,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:43:10+07:00,3.83,30.12,68.6,0.9,0,311,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:43:18+07:00,3.79,30.12,68.8,0.9,0,312,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:43:26+07:00,3.81,30.12,68.8,0.9,0,313,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:43:39+07:00,3.79,30.12,68.8,0.9,0,314,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:43:51+07:00,3.8,30.12,68.6,0.9,0,315,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:44:05+07:00,3.84,30.19,68.8,0.9,0,316,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:44:18+07:00,3.65,30.19,68.6,0.9,0,317,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:44:31+07:00,3.8,30.19,68.6,0.9,0,318,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:44:42+07:00,3.77,30.19,68.6,0.9,0,319,axit,3.0,reference_meter,axit
+D007,OP1,2026-12-13T12:44:59+07:00,3.83,30.19,68.6,0.9,0,320,axit,3.0,reference_meter,axit
+D008,OP1,2026-12-13T12:57:52+07:00,6.88,28.38,70.0,0.9,0,321,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T12:57:59+07:00,6.87,28.34,70.0,0.9,0,322,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T12:58:05+07:00,6.86,28.34,70.0,0.9,0,323,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T12:58:12+07:00,6.89,28.38,70.2,0.9,0,324,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T12:58:18+07:00,6.87,28.34,70.2,0.9,0,325,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T12:59:08+07:00,6.88,28.38,69.5,0.9,0,326,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T12:59:15+07:00,6.88,28.38,70.0,0.9,0,327,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T12:59:21+07:00,6.88,28.41,69.8,0.9,0,328,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T12:59:27+07:00,6.86,28.41,69.7,0.9,0,329,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T12:59:34+07:00,6.89,28.38,70.0,0.9,0,330,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:00:59+07:00,6.84,28.44,69.8,0.9,0,331,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:01:05+07:00,6.86,28.44,69.8,0.9,0,332,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:01:12+07:00,6.88,28.47,69.8,0.9,0,333,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:01:18+07:00,6.93,28.44,69.7,0.9,0,334,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:01:25+07:00,6.88,28.47,69.5,0.9,0,335,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:06:06+07:00,6.88,28.62,69.5,0.9,0,336,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:06:12+07:00,6.92,28.59,69.7,0.9,0,337,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:06:19+07:00,6.88,28.59,69.5,0.9,0,338,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:06:26+07:00,6.86,28.62,69.4,0.9,0,339,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:06:32+07:00,6.88,28.59,69.5,0.9,0,340,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:07:16+07:00,6.88,28.62,69.5,0.9,0,341,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:07:23+07:00,6.88,28.62,69.4,0.9,0,342,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:07:29+07:00,6.89,28.62,69.4,0.9,0,343,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:07:36+07:00,6.89,28.62,69.5,0.9,0,344,gần trung tính,6.5,reference_meter,gần trung tính
+D008,OP1,2026-12-13T13:07:43+07:00,6.87,28.62,69.4,0.9,0,345,gần trung tính,6.5,reference_meter,gần trung tính
+D009,OP1,2026-12-13T13:12:59+07:00,6.87,27.97,35.6,0.9,0,346,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:13:05+07:00,6.85,27.97,50.6,0.9,0,347,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:13:12+07:00,6.83,28.03,55.2,0.9,0,348,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:13:18+07:00,6.89,28.0,54.5,0.9,0,349,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:13:25+07:00,6.87,28.06,54.8,0.9,0,350,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:18:46+07:00,6.86,28.25,73.9,0.9,0,351,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:18:53+07:00,6.86,28.25,73.6,0.9,0,352,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:18:59+07:00,6.88,28.25,73.8,0.9,0,353,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:19:05+07:00,6.87,28.25,73.8,0.9,0,354,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:19:12+07:00,6.88,28.25,73.8,0.9,0,355,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:19:57+07:00,6.81,28.22,73.6,0.9,0,356,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:20:03+07:00,6.85,28.19,73.6,0.9,0,357,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:20:10+07:00,6.81,28.22,73.6,0.9,0,358,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:20:16+07:00,6.83,28.22,73.6,0.9,0,359,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:20:23+07:00,6.86,28.25,73.6,0.9,0,360,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:21:27+07:00,6.84,28.19,73.6,0.9,0,361,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:21:34+07:00,6.84,28.19,73.6,0.9,0,362,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:21:40+07:00,6.85,28.19,73.6,0.9,0,363,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:21:47+07:00,6.84,28.19,73.6,0.9,0,364,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:21:54+07:00,6.84,28.19,73.6,0.9,0,365,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:22:43+07:00,6.85,28.19,73.3,0.9,0,366,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:22:50+07:00,6.84,28.19,73.4,0.9,0,367,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:22:56+07:00,6.84,28.19,73.4,0.9,0,368,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:23:03+07:00,6.84,28.19,73.6,0.9,0,369,gần trung tính,6.23,reference_meter,axit
+D009,OP1,2026-12-13T13:23:09+07:00,6.83,28.16,70.9,0.9,0,370,gần trung tính,6.23,reference_meter,axit
+D010,OP1,2026-12-13T13:27:15+07:00,5.86,28.41,58.9,0.9,0,371,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:27:21+07:00,5.83,28.38,59.1,0.9,0,372,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:27:28+07:00,5.85,28.41,58.9,0.9,0,373,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:27:34+07:00,5.85,28.38,58.9,0.9,0,374,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:27:41+07:00,5.85,28.34,58.9,0.9,0,375,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:32:27+07:00,6.0,28.56,57.5,0.9,0,376,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:32:33+07:00,5.99,28.56,57.5,0.9,0,377,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:32:40+07:00,6.0,28.56,57.5,0.9,0,378,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:32:46+07:00,6.0,28.56,57.7,0.9,0,379,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:32:53+07:00,5.99,28.56,57.7,0.9,0,380,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:33:38+07:00,6.06,28.53,57.5,0.9,0,381,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:33:44+07:00,6.07,28.56,57.5,0.9,0,382,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:33:50+07:00,6.06,28.53,57.3,0.9,0,383,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:33:57+07:00,6.06,28.53,57.7,0.9,0,384,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:34:04+07:00,6.05,28.53,57.5,0.9,0,385,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:34:43+07:00,6.09,28.5,57.0,0.9,0,386,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:34:50+07:00,6.09,28.5,57.0,0.9,0,387,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:34:56+07:00,6.08,28.5,57.0,0.9,0,388,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:35:03+07:00,6.11,28.5,57.2,0.9,0,389,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:35:09+07:00,6.1,28.5,56.9,0.9,0,390,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:35:54+07:00,6.11,28.5,56.7,0.9,0,391,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:36:00+07:00,6.11,28.5,57.0,0.9,0,392,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:36:07+07:00,6.11,28.5,57.0,0.9,0,393,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:36:13+07:00,6.09,28.5,57.0,0.9,0,394,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:36:15+07:00,6.09,28.5,57.0,0.9,0,395,axit,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:41:01+07:00,6.87,28.59,25.9,0.9,0,396,gần trung tính,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:41:07+07:00,6.88,28.56,25.9,0.9,0,397,gần trung tính,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:41:14+07:00,6.87,28.59,25.9,0.9,0,398,gần trung tính,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:41:20+07:00,6.87,28.56,25.9,0.9,0,399,gần trung tính,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:41:26+07:00,6.87,28.59,25.9,0.9,0,400,gần trung tính,6.75,reference_meter,gần trung tính
+D010,OP1,2026-12-13T13:41:46+07:00,6.87,28.59,25.6,0.9,0,401,gần trung tính,6.75,reference_meter,gần trung tính
+D011,OP1,2026-12-13T13:42:41+07:00,6.87,28.62,25.6,0.9,0,402,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:42:48+07:00,6.87,28.62,25.5,0.9,0,403,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:42:54+07:00,6.86,28.62,25.6,0.9,0,404,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:43:01+07:00,6.87,28.62,25.6,0.9,0,405,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:43:07+07:00,6.89,28.66,25.6,0.9,0,406,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:43:57+07:00,6.89,28.69,25.3,0.9,0,407,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:44:03+07:00,6.88,28.66,25.3,0.9,0,408,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:44:10+07:00,6.9,28.69,25.5,0.9,0,409,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:44:16+07:00,6.88,28.69,25.3,0.9,0,410,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:44:23+07:00,6.9,28.69,25.3,0.9,0,411,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:45:58+07:00,6.88,28.72,25.3,0.9,0,412,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:46:04+07:00,6.9,28.75,25.0,0.9,0,413,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:46:11+07:00,6.94,28.75,25.2,0.9,0,414,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:46:17+07:00,6.87,28.75,25.2,0.9,0,415,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:46:24+07:00,6.92,28.75,25.3,0.9,0,416,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:47:23+07:00,6.89,28.75,25.2,0.9,0,417,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:47:30+07:00,6.88,28.78,25.2,0.9,0,418,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:47:36+07:00,6.87,28.75,25.2,0.9,0,419,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:47:43+07:00,6.88,28.78,25.0,0.9,0,420,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:47:50+07:00,6.89,28.75,14.2,0.9,0,421,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:48:49+07:00,6.9,28.84,27.8,0.9,0,422,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:48:56+07:00,6.9,28.88,28.0,0.9,0,423,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:49:02+07:00,6.92,28.84,27.8,0.9,0,424,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:49:09+07:00,6.93,28.88,28.0,0.9,0,425,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T13:49:16+07:00,6.91,28.84,27.8,0.9,0,426,gần trung tính,6.45,reference_meter,axit
+D011,OP1,2026-12-13T14:01:14+07:00,6.98,28.81,27.3,0.9,0,427,gần trung tính,6.45,reference_meter,axit
+D012,OP1,2026-12-13T14:01:58+07:00,6.89,28.88,27.7,0.9,0,428,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:02:05+07:00,6.98,28.88,27.7,0.9,0,429,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:02:11+07:00,6.95,28.88,27.5,0.9,0,430,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:02:18+07:00,6.92,28.88,27.5,0.9,0,431,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:02:25+07:00,6.99,28.88,27.5,0.9,0,432,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:03:24+07:00,6.96,28.97,27.7,0.9,0,433,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:03:30+07:00,6.95,29.0,27.7,0.9,0,434,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:03:37+07:00,6.96,28.97,27.7,0.9,0,435,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:03:43+07:00,6.96,29.0,27.7,0.9,0,436,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:03:50+07:00,6.97,29.0,27.7,0.9,0,437,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:04:35+07:00,6.97,29.06,27.8,0.9,0,438,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:04:41+07:00,6.94,29.06,27.8,0.9,0,439,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:04:48+07:00,6.96,29.03,27.8,0.9,0,440,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:04:54+07:00,6.98,29.06,27.7,0.9,0,441,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:05:01+07:00,6.96,29.09,27.7,0.9,0,442,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:09:07+07:00,6.97,29.25,27.8,0.9,0,443,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:09:13+07:00,6.96,29.25,27.8,0.9,0,444,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:09:21+07:00,6.96,29.28,27.3,0.9,0,445,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:09:26+07:00,6.95,29.25,27.7,0.9,0,446,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:09:33+07:00,6.95,29.25,27.5,0.9,0,447,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:11:12+07:00,6.95,29.31,27.3,0.9,0,448,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:11:19+07:00,6.99,29.31,27.3,0.9,0,449,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:11:25+07:00,6.93,29.31,27.3,0.9,0,450,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:11:32+07:00,6.94,29.34,27.3,0.9,0,451,gần trung tính,5.56,reference_meter,axit
+D012,OP1,2026-12-13T14:11:38+07:00,6.96,29.34,27.5,0.9,0,452,gần trung tính,5.56,reference_meter,axit
+D013,OP1,2026-12-13T14:19:56+07:00,6.45,29.94,100.0,0.9,0,453,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:20:03+07:00,6.44,29.94,100.0,0.9,0,454,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:20:10+07:00,6.45,29.91,100.0,0.9,0,455,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:20:16+07:00,6.45,29.94,100.0,0.9,0,456,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:20:22+07:00,6.46,29.94,100.0,0.9,0,457,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:21:12+07:00,6.45,30.0,100.0,0.9,0,458,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:21:19+07:00,6.45,30.0,100.0,0.9,0,459,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:21:25+07:00,6.45,30.0,100.0,0.9,0,460,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:21:32+07:00,6.44,30.0,100.0,0.9,0,461,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:21:38+07:00,6.45,30.0,100.0,0.9,0,462,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:22:33+07:00,6.46,30.0,100.0,0.9,0,463,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:22:40+07:00,6.46,30.0,100.0,0.9,0,464,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:22:46+07:00,6.45,30.03,100.0,0.9,0,465,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:22:53+07:00,6.44,30.03,100.0,0.9,0,466,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:22:59+07:00,6.44,30.0,100.0,0.9,0,467,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:24:09+07:00,6.45,30.06,100.0,0.9,0,468,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:24:16+07:00,6.47,30.03,100.0,0.9,0,469,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:24:22+07:00,6.43,30.06,100.0,0.9,0,470,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:24:29+07:00,6.43,30.06,100.0,0.9,0,471,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:24:35+07:00,6.45,30.06,100.0,0.9,0,472,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:25:15+07:00,6.45,30.06,100.0,0.9,0,473,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:25:21+07:00,6.45,30.06,100.0,0.9,0,474,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:25:28+07:00,6.45,30.06,100.0,0.9,0,475,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:25:34+07:00,6.44,30.06,100.0,0.9,0,476,axit,6.7,reference_meter,gần trung tính
+D013,OP1,2026-12-13T14:25:41+07:00,6.44,30.06,100.0,0.9,0,477,axit,6.7,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:29:32+07:00,6.84,30.31,76.2,0.9,0,478,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:29:38+07:00,6.82,30.34,76.1,0.9,0,479,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:29:44+07:00,6.85,30.34,76.1,0.9,0,480,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:29:51+07:00,6.85,30.31,76.2,0.9,0,481,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:29:52+07:00,6.85,30.34,76.2,0.9,0,482,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:30:33+07:00,6.86,30.38,75.9,0.9,0,483,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:30:39+07:00,6.84,30.38,76.1,0.9,0,484,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:30:46+07:00,6.84,30.38,75.9,0.9,0,485,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:30:52+07:00,6.86,30.38,76.1,0.9,0,486,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:30:59+07:00,6.83,30.38,76.1,0.9,0,487,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:31:38+07:00,6.85,30.38,75.8,0.9,0,488,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:31:45+07:00,6.85,30.41,76.1,0.9,0,489,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:31:51+07:00,6.86,30.38,76.2,0.9,0,490,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:31:58+07:00,6.85,30.38,75.8,0.9,0,491,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:32:24+07:00,6.86,30.38,76.1,0.9,0,492,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:33:04+07:00,6.84,30.41,76.1,0.9,0,493,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:33:10+07:00,6.84,30.38,76.1,0.9,0,494,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:33:17+07:00,6.86,30.41,75.8,0.9,0,495,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:33:23+07:00,6.84,30.41,75.9,0.9,0,496,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:33:30+07:00,6.86,30.44,75.9,0.9,0,497,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:34:40+07:00,6.86,30.44,75.8,0.9,0,498,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:34:46+07:00,6.86,30.44,76.1,0.9,0,499,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:34:53+07:00,6.86,30.44,75.9,0.9,0,500,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:34:59+07:00,6.85,30.44,75.9,0.9,0,501,gần trung tính,6.9,reference_meter,gần trung tính
+D014,OP1,2026-12-13T14:35:06+07:00,6.86,30.44,75.9,0.9,0,502,gần trung tính,6.9,reference_meter,gần trung tính
+D015,OP1,2026-12-13T14:42:17+07:00,4.99,30.12,89.8,0.9,0,503,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:42:23+07:00,4.99,30.12,89.8,0.9,0,504,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:42:30+07:00,4.94,30.12,90.0,0.9,0,505,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:42:37+07:00,4.94,30.12,89.8,0.9,0,506,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:42:38+07:00,5.03,30.12,89.8,0.9,0,507,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:43:58+07:00,4.88,30.12,89.7,0.9,0,508,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:44:04+07:00,4.88,30.16,89.7,0.9,0,509,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:44:11+07:00,4.83,30.12,89.7,0.9,0,510,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:44:17+07:00,4.81,30.16,89.7,0.9,0,511,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:44:24+07:00,4.83,30.16,89.7,0.9,0,512,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:45:03+07:00,4.79,30.19,89.5,0.9,0,513,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:45:10+07:00,4.87,30.19,89.5,0.9,0,514,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:45:16+07:00,4.87,30.19,89.7,0.9,0,515,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:45:23+07:00,4.84,30.19,89.7,0.9,0,516,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:45:29+07:00,4.81,30.19,89.7,0.9,0,517,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:46:09+07:00,4.74,30.19,89.5,0.9,0,518,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:46:15+07:00,4.81,30.19,89.5,0.9,0,519,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:46:22+07:00,4.8,30.19,89.8,0.9,0,520,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:46:28+07:00,4.84,30.19,89.7,0.9,0,521,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:46:35+07:00,4.74,30.19,89.5,0.9,0,522,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:47:55+07:00,4.79,30.19,90.5,0.9,0,523,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:48:01+07:00,4.75,30.19,90.5,0.9,0,524,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:48:08+07:00,4.74,30.19,90.5,0.9,0,525,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:48:14+07:00,4.77,30.19,90.5,0.9,0,526,axit,4.9,reference_meter,axit
+D015,OP1,2026-12-13T14:48:21+07:00,4.81,30.19,90.6,0.9,0,527,axit,4.9,reference_meter,axit
+D016,OP1,2026-12-13T14:50:46+07:00,3.89,29.91,69.5,0.9,0,528,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:50:52+07:00,3.96,29.91,69.7,0.9,0,529,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:50:59+07:00,3.96,29.91,69.5,0.9,0,530,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:51:05+07:00,3.96,29.91,69.5,0.9,0,531,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:51:12+07:00,3.94,29.91,69.5,0.9,0,532,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:51:56+07:00,3.85,30.03,69.4,0.9,0,533,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:52:03+07:00,3.81,30.03,69.4,0.9,0,534,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:52:09+07:00,3.83,30.03,69.2,0.9,0,535,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:52:16+07:00,3.8,30.06,69.4,0.9,0,536,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:52:23+07:00,3.79,30.03,69.1,1.6,0,537,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:53:27+07:00,3.83,30.12,68.9,0.9,0,538,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:53:34+07:00,3.77,30.12,69.1,0.9,0,539,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:53:40+07:00,3.78,30.09,68.9,0.9,0,540,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:53:47+07:00,3.67,30.12,68.9,0.9,0,541,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:53:53+07:00,3.71,30.09,68.9,0.9,0,542,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:54:38+07:00,3.83,30.12,68.6,0.9,0,543,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:54:40+07:00,3.79,30.12,68.8,0.9,0,544,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:54:46+07:00,3.81,30.12,68.8,0.9,0,545,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:54:52+07:00,3.79,30.12,68.8,0.9,0,546,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:54:59+07:00,3.8,30.12,68.6,0.9,0,547,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:55:59+07:00,3.84,30.19,68.8,0.9,0,548,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:56:05+07:00,3.65,30.19,68.6,0.9,0,549,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:56:12+07:00,3.8,30.19,68.6,0.9,0,550,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:56:18+07:00,3.77,30.19,68.6,0.9,0,551,axit,3.57,reference_meter,axit
+D016,OP1,2026-12-13T14:56:25+07:00,3.83,30.19,68.6,0.9,0,552,axit,3.57,reference_meter,axit
+D017,OP1,2026-12-13T15:11:46+07:00,7.0,28.38,23.3,0.9,0,553,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:11:53+07:00,7.0,28.38,23.1,0.9,0,554,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:11:59+07:00,7.01,28.38,23.1,0.9,0,555,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:12:06+07:00,7.0,28.38,23.1,0.9,0,556,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:12:12+07:00,7.01,28.38,23.1,0.9,0,557,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:14:17+07:00,6.98,28.44,22.8,0.9,0,558,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:14:24+07:00,7.0,28.38,22.8,0.9,0,559,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:14:30+07:00,6.99,28.41,22.5,0.9,0,560,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:14:37+07:00,6.99,28.44,22.7,0.9,0,561,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:14:44+07:00,6.96,28.41,22.5,0.9,0,562,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:16:08+07:00,6.96,28.44,22.2,0.9,0,563,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:16:15+07:00,7.0,28.44,22.0,0.9,0,564,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:16:21+07:00,6.98,28.44,22.0,0.9,0,565,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:16:28+07:00,7.0,28.44,22.2,0.9,0,566,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:16:34+07:00,6.99,28.47,22.0,0.9,0,567,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:17:44+07:00,7.0,28.5,21.6,0.9,0,568,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:17:51+07:00,7.0,28.44,21.6,0.9,0,569,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:17:57+07:00,7.0,28.47,21.7,0.9,0,570,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:18:04+07:00,7.0,28.47,21.7,0.9,0,571,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:18:50+07:00,7.0,28.5,21.6,0.9,0,572,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:18:56+07:00,6.99,28.47,21.6,0.9,0,573,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:19:03+07:00,6.99,28.5,21.6,0.9,0,574,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:19:09+07:00,7.01,28.5,21.6,0.9,0,575,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:19:16+07:00,7.0,28.5,21.4,0.9,0,576,gần trung tính,6.32,reference_meter,axit
+D017,OP1,2026-12-13T15:19:22+07:00,6.96,28.5,21.6,0.9,0,577,gần trung tính,6.32,reference_meter,axit
+D018,OP1,2026-12-13T15:23:01+07:00,6.87,29.41,2.3,0.9,0,578,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:23:08+07:00,6.9,29.44,2.5,0.9,0,579,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:23:14+07:00,6.93,29.44,2.7,0.9,0,580,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:23:21+07:00,6.94,29.41,2.5,0.9,0,581,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:23:22+07:00,6.96,29.44,2.5,0.9,0,582,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:24:07+07:00,6.96,29.47,2.5,0.9,0,583,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:24:14+07:00,6.99,29.5,2.3,0.9,0,584,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:24:20+07:00,6.94,29.5,2.3,0.9,0,585,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:24:27+07:00,6.99,29.5,2.3,0.9,0,586,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:24:33+07:00,7.0,29.47,2.7,0.9,0,587,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:25:18+07:00,6.95,29.5,2.2,0.9,0,588,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:25:24+07:00,6.96,29.53,2.3,0.9,0,589,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:25:31+07:00,6.96,29.5,2.2,0.9,0,590,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:25:37+07:00,6.94,29.5,2.3,0.9,0,591,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:25:44+07:00,6.97,29.53,2.2,0.9,0,592,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:26:23+07:00,6.95,29.56,1.9,0.9,0,593,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:26:30+07:00,6.95,29.56,2.2,0.9,0,594,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:26:36+07:00,6.98,29.56,2.0,0.9,0,595,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:26:43+07:00,6.92,29.56,2.0,0.9,0,596,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:26:49+07:00,6.98,29.56,2.2,0.9,0,597,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:27:34+07:00,6.99,29.59,2.0,0.9,0,598,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:27:40+07:00,6.93,29.59,2.3,0.9,0,599,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:27:47+07:00,6.92,29.59,1.9,0.9,0,600,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:27:53+07:00,6.89,29.59,2.2,0.9,0,601,gần trung tính,6.19,reference_meter,axit
+D018,OP1,2026-12-13T15:28:00+07:00,6.94,29.59,2.0,0.9,0,602,gần trung tính,6.19,reference_meter,axit
+D019,OP1,2026-12-13T15:31:35+07:00,7.02,29.5,5.2,0.9,0,603,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:31:42+07:00,7.0,29.5,5.2,0.9,0,604,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:31:48+07:00,6.99,29.5,5.2,0.9,0,605,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:31:55+07:00,6.99,29.5,5.3,0.9,0,606,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:32:01+07:00,7.0,29.5,5.3,0.9,0,607,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:32:41+07:00,7.1,29.56,5.2,0.9,0,608,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:32:48+07:00,7.04,29.53,5.2,0.9,0,609,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:32:54+07:00,7.12,29.53,5.3,0.9,0,610,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:33:00+07:00,7.09,29.56,5.2,0.9,0,611,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:33:07+07:00,7.11,29.56,5.2,0.9,0,612,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:33:52+07:00,7.15,29.59,5.2,0.9,0,613,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:33:59+07:00,7.15,29.56,5.2,0.9,0,614,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:34:05+07:00,7.16,29.59,5.2,0.9,0,615,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:34:11+07:00,7.16,29.59,5.5,0.9,0,616,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:34:18+07:00,7.18,29.59,5.3,0.9,0,617,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:35:07+07:00,7.19,29.62,5.3,0.9,0,618,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:35:14+07:00,7.22,29.62,5.2,0.9,0,619,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:35:20+07:00,7.18,29.62,5.3,0.9,0,620,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:35:27+07:00,7.2,29.62,5.2,0.9,0,621,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:35:33+07:00,7.21,29.69,5.3,0.9,0,622,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:36:18+07:00,7.25,29.66,5.5,0.9,0,623,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:36:24+07:00,7.23,29.69,5.3,0.9,0,624,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:36:31+07:00,7.28,29.69,5.2,0.9,0,625,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:36:37+07:00,7.22,29.69,5.5,0.9,0,626,gần trung tính,6.5,reference_meter,gần trung tính
+D019,OP1,2026-12-13T15:36:44+07:00,7.22,29.69,5.3,0.9,0,627,gần trung tính,6.5,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:39:24+07:00,6.94,28.22,55.5,0.9,0,628,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:39:30+07:00,6.91,28.19,55.5,0.9,0,629,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:39:37+07:00,6.95,28.22,55.8,0.9,0,630,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:39:43+07:00,6.92,28.22,55.8,0.9,0,631,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:39:50+07:00,6.9,28.22,55.8,0.9,0,632,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:40:55+07:00,6.95,28.25,55.8,0.9,0,633,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:41:01+07:00,6.92,28.22,55.9,0.9,0,634,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:41:07+07:00,6.95,28.22,55.6,0.9,0,635,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:41:14+07:00,6.96,28.25,55.8,0.9,0,636,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:41:21+07:00,6.96,28.25,55.6,0.9,0,637,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:42:00+07:00,6.96,28.25,55.9,0.9,0,638,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:42:06+07:00,6.96,28.28,55.8,0.9,0,639,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:42:13+07:00,6.95,28.25,55.9,0.9,0,640,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:42:19+07:00,6.95,28.25,55.9,0.9,0,641,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:42:26+07:00,6.96,28.25,55.6,0.9,0,642,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:43:11+07:00,6.99,28.31,55.9,0.9,0,643,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:43:17+07:00,6.98,28.31,55.8,0.9,0,644,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:43:24+07:00,7.0,28.31,55.9,0.9,0,645,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:43:30+07:00,6.99,28.31,55.9,0.9,0,646,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:43:37+07:00,6.99,28.31,55.8,0.9,0,647,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:44:16+07:00,7.0,28.38,55.8,0.9,0,648,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:44:23+07:00,7.01,28.34,55.8,0.9,0,649,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:44:29+07:00,7.03,28.34,55.8,0.9,0,650,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:44:36+07:00,6.97,28.34,56.1,0.9,0,651,gần trung tính,6.94,reference_meter,gần trung tính
+D020,OP1,2026-12-13T15:44:42+07:00,6.96,28.34,55.9,0.9,0,652,gần trung tính,6.94,reference_meter,gần trung tính

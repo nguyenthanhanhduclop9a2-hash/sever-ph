@@ -1,0 +1,23 @@
+﻿sample_id,reference_ph,ph_source,is_buffer,note,created_at
+D001,5.0,reference_meter,0,đất vườn sau nhà,2026-12-13T23:46:01+07:00
+D002,4.3,reference_meter,0,đất dưới bồn nước,2026-12-13T10:46:24+07:00
+D003,4.5,reference_meter,0,Đất vườn bỏ hoang,2026-12-13T11:22:32+07:00
+D004,5.7,reference_meter,0,đất trồng cây giống ổi,2026-12-13T11:46:09+07:00
+D005,3.45,reference_meter,0,đất trồng cây cảnh lớn,2026-12-13T11:58:55+07:00
+D006,4.55,reference_meter,0,đất trồng cây cảnh nhỏ,2026-12-13T11:59:09+07:00
+D007,3.0,reference_meter,0,đất công viên,2026-12-13T12:18:26+07:00
+D008,6.5,reference_meter,0,đất trồng sen đá,2026-12-13T12:56:09+07:00
+D009,6.23,reference_meter,0,đất ươm cây cảnh,2026-12-13T12:56:46+07:00
+D010,6.75,reference_meter,0,đất cây hoang,2026-12-13T13:10:42+07:00
+D011,6.45,reference_meter,0,đất trồng mai,2026-12-13T13:11:51+07:00
+D012,5.56,reference_meter,0,đất ủ chấu chưa trồng cây,2026-12-13T13:50:59+07:00
+D013,6.7,reference_meter,0,đất ươm cây trồng 1,2026-12-13T13:52:36+07:00
+D014,6.9,reference_meter,0,đất ươm cây trồng 2,2026-12-13T13:52:49+07:00
+D015,4.9,reference_meter,0,đất ươm cây trồng 3,2026-12-13T13:52:59+07:00
+D016,3.57,reference_meter,0,đất ươm cây trồng 4,2026-12-13T13:53:11+07:00
+D017,6.32,reference_meter,0,đất ủ bã trà,2026-12-13T13:53:40+07:00
+D018,6.19,reference_meter,0,đất cát,2026-12-13T13:54:02+07:00
+D019,6.5,reference_meter,0,đất ven đường gần sông,2026-12-13T13:54:47+07:00
+D020,6.94,reference_meter,0,đất bờ sông khô,2026-12-13T13:55:15+07:00
+F004,4.0,buffer,1,dung dịch đệm pH4,2026-12-12T12:13:13+07:00
+F007,7.0,buffer,1,dung dịch đệm pH7,2026-12-12T12:15:12+07:00

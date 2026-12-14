@@ -1,0 +1,14 @@
+{
+  "method": "two_point_linear_calibration",
+  "buffer_reference_ph": {
+    "F004": 4.0,
+    "F007": 7.0
+  },
+  "buffer_mean_baseline_ph": {
+    "F007": 7.293939393939394,
+    "F004": 3.874615384615385
+  },
+  "slope": 0.8773664010252985,
+  "intercept": 0.6005426446427471,
+  "warning": " "
+}

@@ -1,14 +1,16 @@
 # Thư mục dữ liệu của pipeline ML
 
-## Cảnh báo quan trọng
+## Nguồn dữ liệu và giới hạn
 
-- `simulated/` là **bộ dữ liệu GIẢ LẬP (fixture)** — chỉ dùng để kiểm tra code
-  `label_data.py` → `train.py` chạy đúng. **KHÔNG** dùng số liệu trong
-  `simulated/` để báo cáo hoặc bảo vệ, vì đề xuất (cam kết K) yêu cầu dữ liệu
-  đo thật ≥ 500 bản ghi do nhóm tự thu.
-- Dữ liệu đo thật phải được đặt trực tiếp trong thư mục này (hoặc thư mục bạn
-  cấu hình) dưới dạng `records.csv` + `samples.csv`, rồi chạy
-  `ml/label_data.py` để tạo `labeled.csv`.
+- CSV giả lập cũ đã được xóa. `ml/train.py` và `ml/train_measured.py` từ chối dữ
+  liệu nằm trong `simulated/` hoặc có `is_simulated=true`.
+- Dữ liệu đo mới hiện nằm trong `measured/`; dùng `ml/train_measured.py` để train.
+- Dữ liệu từ API/SQLite theo schema đầy đủ có thể tiếp tục dùng
+  `ml/export_from_db.py` → `ml/label_data.py` → `ml/train.py`, nhưng chỉ với bản
+  ghi thực tế.
+- Workbook có 20 mẫu đất độc lập; khi có CSV mẫu đăng ký, nhãn `reference_meter`
+  được giữ làm pH tham chiếu. Mẫu `declared` và nhãn suy ra từ hiệu chuẩn không
+  được dùng để train.
 
 ## Định dạng tệp
 
@@ -42,5 +44,34 @@ moisture_pct, moisture_adc, baseline_ph, is_simulated`.
    `python ml/export_from_db.py --db server/soil.db --out ml/data`
 4. `python ml/label_data.py --records ml/data/records.csv --samples ml/data/samples.csv --out ml/data/labeled.csv`
 5. `python ml/train.py --data ml/data/labeled.csv --out ml/results`
-6. Kết quả thật nằm trong `ml/results/` (metrics.json + biểu đồ). Đừng xóa
-   `test_sample_ids.json` — đó là danh sách mẫu kiểm thử đã khóa (đề xuất F6).
+6. Kết quả nằm trong `ml/results/`; không dùng kết quả từ bất kỳ dữ liệu giả lập nào.
+
+## Workbook đo thực tế và hiệu chuẩn hai điểm
+
+Workbook `maudo.xlsx` có các phép đo `F004` (đệm pH 4), `F007` (đệm pH 7)
+và các mẫu đất `D001`–`D020`. Để chuyển workbook thành CSV và tạo mô hình thử
+nghiệm bằng các cột thực sự có trong file:
+
+```powershell
+python ml/import_measurements.py --input C:\Users\admin\Desktop\maudo.xlsx --registered-samples C:\Users\admin\Desktop\dangkymau.csv --out ml/data/measured
+python ml/train_measured.py --data ml/data/measured/labeled.csv --out ml/data/measured
+```
+
+Importer dùng trung bình số đo `baseline_ph` của F004/F007 để tính hiệu chuẩn
+tuyến tính làm baseline. Khi truyền `--registered-samples`, pH tham chiếu và
+`ph_source` đã đăng ký được giữ nguyên và gắn vào từng lượt đo. Chỉ mẫu đất có
+`ph_source=reference_meter` được dùng làm nhãn huấn luyện/kiểm thử; mẫu `declared`
+và nhãn suy ra từ `two_point_calibration` bị loại. Mô hình dùng `baseline_ph`,
+nhiệt độ, độ ẩm và thời gian ổn định; dữ liệu được gộp theo mã mẫu trước khi
+chia train/test để không coi các lần đo lặp là mẫu độc lập.
+
+**Giới hạn:** chỉ nhãn được đo bằng máy tham chiếu độc lập phù hợp làm ground
+truth. Nhãn khai báo hoặc suy ra từ chính cảm biến không dùng để huấn luyện.
+Cần thêm mẫu độc lập và nhãn máy đo chuẩn để đánh giá khách quan. Bộ CSV giả
+lập cũ đã được xóa; `tools/simulate_data.py` chỉ là công cụ
+kiểm thử, và dữ liệu sinh ra từ đó không thể dùng để train.
+
+Nếu bỏ `--registered-samples`, importer vẫn xuất pH suy ra từ hiệu chuẩn để
+tham khảo, nhưng `train_measured.py` sẽ từ chối các nhãn này làm dữ liệu train.
+Giá trị `ph_source` thiếu trong CSV đăng ký được coi là `declared`, không phải
+nhãn đo độc lập.
