@@ -363,7 +363,7 @@ def api_post(duong_dan, du_lieu):
 # ------------------------------------------
 with st.sidebar:
     st.header("Smart Soil Advisor")
-    server = st.text_input("Địa chỉ máy chủ", value="Nhập địa chỉ")
+    server = st.text_input("Địa chỉ máy chủ", value="https://feels-exist-merchants-excuse.trycloudflare.com")
     st.session_state["server_url"] = server.strip() or "http://localhost:8000"
 
     try:
