@@ -336,7 +336,7 @@ def _lam_dep_bieu_do(fig, height=380):
 # Gọi API
 # ------------------------------------------
 def _url(duong_dan):
-    return st.session_state.get("server_url", "http://localhost:8000").rstrip("/") + duong_dan
+    return st.session_state.get("server_url", "https://feels-exist-merchants-excuse.trycloudflare.com").rstrip("/") + duong_dan
 
 
 @st.cache_data(ttl=3, show_spinner=False)
